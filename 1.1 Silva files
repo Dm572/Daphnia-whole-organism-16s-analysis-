@@ -1,0 +1,10 @@
+qiime rescript get-silva-data \
+    --p-version '138.1' \
+    --p-target 'SSURef_NR99' \
+    --o-silva-sequences silva-138.1-rna-seqs.qza \
+    --o-silva-taxonomy silva-138.1-tax.qza
+
+###Wait until first command is finished and then run the second ##
+qiime rescript reverse-transcribe \
+    --i-rna-sequences silva-138.1-rna-seqs.qza \
+    --o-dna-sequences silva-138.1-seqs.qza
