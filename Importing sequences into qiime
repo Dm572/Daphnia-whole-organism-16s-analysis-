@@ -13,3 +13,9 @@ qiime tools import \
   --input-path PairedEndFastqManifestPhred33.csv \
   --output-path paired-end-demux.qza \
   --input-format PairedEndFastqManifestPhred33
+
+## Visualise the import
+qiime demux summarize \
+--i-data paired-end-demux.qza \
+--o-visualization paired-end-demux.qzv 
+##.qzv files get uploaded into view qiime2 website
