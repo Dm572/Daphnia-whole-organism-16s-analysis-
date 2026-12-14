@@ -1,0 +1,15 @@
+﻿sample-id,genotype,treatment,replicate,group,sample_type,Extraction_batch,Extraction_date,Extraction__method,Qubit (ng in 44uL),qPCRCt,qPCRCN,Log10qPCRCopy
+1,7_5,Control,1,,Whole organism,1,10/08/2026,Qiagen Blood and Tissue kit,16.8,,"381,295.69",5.581261894
+2,7_5,Control,2,,Whole organism,1,10/08/2026,Qiagen Blood and Tissue kit,4.48,,"154,443.13",5.188768581
+3,7_5,Control,3,,Whole organism,1,10/08/2026,Qiagen Blood and Tissue kit,5.96,,"270,772.56",5.432604656
+4,7_5,Glyphosate,1,,Whole organism,1,10/08/2026,Qiagen Blood and Tissue kit,10.2,,"225,619.91",5.353377414
+5,7_5,Glyphosate,2,,Whole organism,1,10/08/2026,Qiagen Blood and Tissue kit,5.2,,"819,007.75",5.913288011
+6,7_5,Glyphosate,3,,Whole organism,1,10/08/2026,Qiagen Blood and Tissue kit,12.8,,"133,704.22",5.126145112
+7,9_20,Control,1,,Whole organism,1,10/08/2026,Qiagen Blood and Tissue kit,7.92,,"110,044.48",5.041568251
+8,9_20,Control,2,,Whole organism,1,10/08/2026,Qiagen Blood and Tissue kit,10.6,,"553,458.81",5.743085307
+9,9_20,Control,3,,Whole organism,1,10/08/2026,Qiagen Blood and Tissue kit,12.8,,"429,188.41",5.632647982
+10,9_20,Glyphosate,1,,Whole organism,1,10/08/2026,Qiagen Blood and Tissue kit,10.4,,"166,221.52",5.220687239
+11,9_20,Glyphosate,2,,Whole organism,1,10/08/2026,Qiagen Blood and Tissue kit,12.5,,"579,523.06",5.763070724
+12,9_20,Glyphosate,3,,Whole organism,1,10/08/2026,Qiagen Blood and Tissue kit,13.1,,"131,604.09",5.1192694
+13,Extraction control,,1,,Control,1,10/08/2026,Qiagen Blood and Tissue kit,Too low ,,"2,659.23",3.424755575
+14,Extraction control ,,2,,Control,1,10/08/2026,Qiagen Blood and Tissue kit,Too low ,,"2,404.52",3.381028574
