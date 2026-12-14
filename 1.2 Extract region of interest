@@ -1,0 +1,21 @@
+#!/bin/bash
+#SBATCH --job-name=extract_reads
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=12
+#SBATCH --mem=32G
+#SBATCH --time=04:00:00
+#SBATCH --export=NONE
+
+module load qiime2/2024.5
+qiime2-amplicon
+cd /scratch/evo-epi/dm572/Daphnia_microbiome
+
+qiime feature-classifier extract-reads \
+  --i-sequences silva-138.1-seqs.qza \
+  --p-f-primer ACTCCTACGGGAGGCAGCAG \
+  --p-r-primer GGACTACHVGGGTWTCTAAT \
+  --o-reads silva-v34.ref.seqs.qza \
+  --p-n-jobs $SLURM_CPUS_PER_TASK
+
+  ###Got the primers from BGI 
+
