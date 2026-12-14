@@ -1,0 +1,15 @@
+echo "sample-id,absolute-filepath,direction" > PairedEndFastqManifestPhred33.csv
+
+for f in "$PWD"/RemovePrimer_Final.*_1.fq.gz; do
+    id=$(basename "$f")
+    id=${id#RemovePrimer_Final.}
+    id=${id%_HKD*}
+    echo "$id,$f,forward"
+    echo "$id,${f%_1.fq.gz}_2.fq.gz,reverse"
+done >> PairedEndFastqManifestPhred33.csv 
+### Run the aboce first, then import using this
+qiime tools import \
+  --type 'SampleData[PairedEndSequencesWithQuality]' \
+  --input-path PairedEndFastqManifestPhred33.csv \
+  --output-path paired-end-demux.qza \
+  --input-format PairedEndFastqManifestPhred33
