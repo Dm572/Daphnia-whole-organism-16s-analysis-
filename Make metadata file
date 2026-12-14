@@ -1,0 +1,8 @@
+### Make metadata
+cd /scratch/evo-epi/dm572/Daphnia_microbiome
+
+printf "sample-id\tbatch\n" > metadata.tsv
+for i in {1..13}; do printf "0_%s\tdaphnia\n" "$i"; done >> metadata.tsv
+
+head metadata.tsv
+wc -l metadata.tsv    # should be 14 (header + 13 samples)
