@@ -1,0 +1,20 @@
+#!/bin/bash
+#SBATCH --job-name=classify_silva
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=64G
+#SBATCH --time=06:00:00
+#SBATCH --export=NONE
+
+module load qiime2/2024.5
+qiime2-amplicon
+cd /scratch/evo-epi/dm572/Daphnia
+_microbiome
+
+qiime feature-classifier classify-sklearn \
+  --i-classifier silva-v34.classifier.trained.qza \
+  --p-confidence 0.7 \
+  --i-reads rep-seqs-dada2.qza \
+  --o-classification taxonomy.silva.sklearn.qza \
+  --p-n-jobs $SLURM_CPUS_PER_TASK
+
